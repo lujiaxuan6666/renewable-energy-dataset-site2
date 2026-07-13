@@ -1,2 +1,2 @@
 # renewable-energy-dataset-site2
-Dataset 3 from 2021 State Grid Renewable Energy Power Forecasting Competition, using Site 2 data as research object.
+The third dataset originates from the dataset released for the 2021 State Grid Renewable Energy Power Forecasting Competition. Site 2 is selected as experimental data in this study, and the original dataset was formally published in the literature: Solar and wind power data from the Chinese State Grid Renewable Energy Generation Forecasting Competition ([https://doi.org/10.1038/s41597-022-01696-6](https://link.wtturl.cn/?target=https%3A%2F%2Fdoi.org%2F10.1038%2Fs41597-022-01696-6&scene=im&aid=497858&lang=zh)).
